@@ -1,0 +1,38 @@
+ <!DOCTYPE html>
+ <html lang="en">
+ <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/stylesheets/cards.css">
+ </head>
+ <body>
+   <div class="info">
+      <a id="back" href="/">Go back</a>
+      <h1 id="users">All Users</h1>
+      
+   </div>
+    <main>
+      <% if(users.length > 0){ %>
+       <%  users.forEach(function(user){ %>
+         <div class="card">
+            <div class="image">
+               <img src="<%= user.image %>" alt="image">
+            </div>
+            <h2><%= user.name  %></h2>
+            <p><%= user.email %></p>
+            <div class="tag">
+               <a id="delete" href="/delete/<%= user._id %>">Delete</a>
+               <a id="edit" href="/edit/<%= user._id %>">Edit</a>
+            </div>
+         </div>
+      <%   })  %>
+
+   <%  } else{ %>
+      <h1>No Users Yet...</h1>
+<%   } %>
+      
+      
+    </main>
+ </body>
+ </html>

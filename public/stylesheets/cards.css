@@ -1,0 +1,155 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,body{
+    width: 100%;
+    height: 100%;
+    margin: 0;
+}
+
+@media (min-width: 769px) {
+    html, body { overflow: hidden; }
+}
+
+main{
+    width: 100%;
+    height: calc(100vh - 50px);
+    overflow-y: auto;
+    padding: 20px 20px 0px 55px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px 40px;
+    background-color: rgba(0, 0, 0, 0.881);
+}
+
+.card{
+    height: 350px;
+    width: 250px;
+    padding: 10px 10px;
+    color: white;
+    font-family:Arial, Helvetica, sans-serif;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 10px;
+    border: 1px solid crimson;
+}
+
+.card .image{
+    width: 230px;
+    height: 230px;
+    overflow: hidden;
+    border: 1px solid gray;
+    background-color: orange;
+}
+
+.card p{
+    color: rgba(255, 255, 255, 0.716);
+    margin-bottom: 15px;
+}
+
+main h1{
+    color: rgba(255, 255, 255, 0.716);
+    width: 100%; 
+}
+
+.image img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.card .tag{
+    height: 20px;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.tag a{
+    text-decoration: none;
+    color: rgba(255, 255, 255, 0.822);
+    font-weight: 700;
+    font-size: 15px;
+}
+
+#edit{ color: orange; }
+#delete{ color: orangered; }
+
+.card h2{
+    text-transform: uppercase;
+    font-size: 16px;
+}
+
+.info{
+    height: 50px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    background-color: rgba(0, 0, 0, 0.881);
+}
+
+.info #back{
+    text-decoration: none;
+    color: blue;
+    font-weight: 700;
+    font-size: 20px;
+    padding-top: 15px;
+    margin-left: 55px;
+    align-self: flex-start;
+}
+
+.info #users{
+    color: white;
+    font-family:Arial, Helvetica, sans-serif;
+    margin: auto;
+    margin-right: 45%;
+}
+
+/* --- RESPONSIVE MEDIA QUERIES --- */
+
+/* For Tablets and Small Desktops */
+@media (max-width: 1024px) {
+    main {
+        padding: 20px;
+        justify-content: center;
+    }
+    .info #users {
+        margin-right: 20%;
+    }
+}
+
+/* For Mobile Devices */
+@media (max-width: 600px) {
+    main {
+        padding: 15px;
+        justify-content: center; 
+        gap: 20px; 
+    }
+
+    .info {
+        flex-direction: row;
+        padding: 0 15px;
+    }
+
+    .info #back {
+        margin-left: 0;
+        font-size: 16px;
+    }
+
+    .info #users {
+        margin-right: 0;
+        font-size: 18px;
+    }
+
+    .card {
+        width: 100%; 
+        max-width: 280px;
+    }
+}

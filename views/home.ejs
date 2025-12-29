@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/stylesheets/home.css">
+</head>
+<body>
+    <main>
+        <h1>Create User Profiles</h1>
+        <div class="home">
+            <form action="/create" method="post">
+                <input type="text" placeholder="Your Image" name="image" required/>
+                <input type="text" placeholder="Your Name" name="name" required />
+                <input type="text" placeholder="Your Email" name="email" required/>
+                <button type="submit" class="btn">Create New Profile</button>
+            </form>
+        </div>
+         <a href="/read">Show All Users</a>
+    </main>
+</body>
+</html>

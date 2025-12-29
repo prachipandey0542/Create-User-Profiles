@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/stylesheets/update.css">
+</head>
+<body>
+    <main>
+        <h1>Edit Your Profile</h1>
+        <div class="home">
+            <form action="/edit/<%= user._id %>" method="post">
+                <input type="text" placeholder="Your Image" value="<%= user.image %>" name="image"/>
+                <input type="text" placeholder="Your Name" value="<%= user.name %>" name="name"/>
+                <input type="text" placeholder="Your email" value="<%= user.email %>" name="email"/>
+                <button type="submit" class="btn">Save Updates</button>
+            </form>
+        </div>
+         <a href="/read">Go Back</a>
+    </main>
+</body>
+</html>
